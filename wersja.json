@@ -1,0 +1,17 @@
+{
+  "code": 4,
+  "name": "1.3",
+  "minSdk": 26,
+  "apk": "https://github.com/ogryz21-beep/Wave-fm/raw/main/pobierz/WaveFM-1.3.apk",
+  "size": 1248663,
+  "sha256": "c275bd4dcc77beb64a35e1d445c98dadbd0353e301cca0040a679897df7cbb10",
+  "news": [
+    "12 nowych stacji ESKI, w tym Gorąca 20, Rap 20, Do Pracy i polskie hity",
+    "Ucieczka od reklam jednym przyciskiem, także w aucie",
+    "Co teraz gra na innych stacjach",
+    "Tryb słabego zasięgu, który włącza się i wyłącza sam",
+    "Wyszukiwarka stacji i utworów, szukanie w Spotify",
+    "Dwa widżety na pulpit",
+    "Kopia ustawień do pliku i powiadomienia o nowej wersji"
+  ]
+}
