@@ -1,17 +1,16 @@
 {
-  "code": 4,
-  "name": "1.3",
+  "code": 6,
+  "name": "1.4",
   "minSdk": 26,
-  "apk": "https://github.com/ogryz21-beep/Wave-fm/raw/main/pobierz/WaveFM-1.3.apk",
-  "size": 1248663,
-  "sha256": "c275bd4dcc77beb64a35e1d445c98dadbd0353e301cca0040a679897df7cbb10",
+  "apk": "https://github.com/ogryz21-beep/Wave-fm/raw/main/pobierz/WaveFM-1.4.apk",
+  "size": 1302409,
+  "sha256": "5582e8403756b5feb4f1f298a52a2b8ada5316bcd53e31da0c9160b193de82fe",
   "news": [
-    "12 nowych stacji ESKI, w tym Gorąca 20, Rap 20, Do Pracy i polskie hity",
-    "Ucieczka od reklam jednym przyciskiem, także w aucie",
-    "Co teraz gra na innych stacjach",
-    "Tryb słabego zasięgu, który włącza się i wyłącza sam",
-    "Wyszukiwarka stacji i utworów, szukanie w Spotify",
-    "Dwa widżety na pulpit",
-    "Kopia ustawień do pliku i powiadomienia o nowej wersji"
+    "Wybór miasta i ulubionych stacji przy pierwszym uruchomieniu, 38 miejskich stacji ESKI",
+    "Wyłącznik czasowy, który stopniowo ścisza radio",
+    "Statystyki: najczęściej słuchane stacje, wykonawcy i utwory",
+    "Nowy średni widżet na miejsce 6 ikon, a w małym także poprzednia stacja",
+    "Łatwiejsze dodawanie widżetów na telefonach Xiaomi",
+    "Przycisk „Zgłoś problem”"
   ]
 }

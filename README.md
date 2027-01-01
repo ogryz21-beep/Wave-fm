@@ -4,18 +4,19 @@
 
 ### [⬇ Pobierz Wave FM](https://github.com/ogryz21-beep/Wave-fm/raw/main/WaveFM.apk)
 
-Wersja **1.3**, plik APK, 1,2 MB, Android 8.0 lub nowszy.
+Wersja **1.4**, plik APK, 1,2 MB, Android 8.0 lub nowszy.
 
 ![Ekrany aplikacji](obrazki/podglad.jpg)
 
 ## Co potrafi
 
-- 28 polskich stacji: ESKA, RMF FM, RMF MAXX, Radio ZET, Antyradio, VOX FM, Meloradio, TOK FM, Radio PLUS, Trójka, Radio 357, Radio Nowy Świat i inne
+- 59 polskich stacji, w tym ESKA w 38 miastach, RMF FM, RMF MAXX, Radio ZET, Antyradio, VOX FM, Meloradio, TOK FM, Radio PLUS, Trójka, Radio 357, Radio Nowy Świat i inne
 - pokazuje wykonawcę i tytuł, zapisuje utwory i szuka ich w Spotify lub YouTube
 - przycisk „Ucieknij od reklam” przełącza na stację z piosenką, a potem sam wraca
 - działa w Android Auto, także w autach z samym pokrętłem
 - przy słabym zasięgu sama zbiera większy zapas dźwięku
-- ma dwa widżety na pulpit, pełny ekran z zegarem i 14 kolorów
+- ma wyłącznik czasowy i statystyki słuchania
+- ma trzy widżety na pulpit, pełny ekran z zegarem i 14 kolorów
 
 ## Instalacja na telefonie
 
@@ -40,9 +41,13 @@ Android Auto pokazuje aplikacje spoza Sklepu Play dopiero po jednorazowej zgodzi
 
 Na telefonach Xiaomi włącz też **Autostart** i ustaw baterię na **Brak ograniczeń**. Przyciski do tego są w ustawieniach Wave FM.
 
+## Coś nie działa?
+
+W aplikacji otwórz ustawienia i dotknij **Zgłoś problem**. Przed wysłaniem zobaczysz całą treść zgłoszenia.
+
 ## Prywatność
 
-Aplikacja nie ma reklam, kont ani śledzenia. Łączy się z serwerami stacji, po loga z Wikimedia Commons i Google, po zapasowe adresy z katalogiem radio-browser.info, a po nowe wersje z tą stroną.
+Aplikacja nie ma reklam, kont ani śledzenia. Łączy się z serwerami stacji, po loga z Wikimedia Commons i Google, po zapasowe adresy z katalogiem radio-browser.info, a po nowe wersje z tą stroną. Statystyki słuchania są liczone i trzymane tylko w urządzeniu.
 
 ## Prawa
 
